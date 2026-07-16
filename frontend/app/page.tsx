@@ -24,15 +24,16 @@ export default function LandingPage() {
             <span className="grid h-9 w-9 place-items-center rounded-xl bg-primary text-white"><CalendarCheck size={20} /></span>
             Bookwise
           </Link>
-          <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex dark:text-slate-300">
+          <nav className="hidden items-center gap-6 text-sm font-large font-bold text-slate-600 md:flex dark:text-slate-300">
             <a href="#features">Features</a>
             <a href="#pricing">Pricing</a>
             <a href="#faq">FAQ</a>
-            <Link href="/login">Login</Link>
+            
           </nav>
           <div className="flex items-center gap-2">
             <ModeToggle />
-            <Link className="btn-primary" href="/register">Start Free Trial</Link>
+            <Link className="btn-primary" href="/login">Login</Link>
+            <Link className="btn-primary" href="/register">Sign Up</Link>
           </div>
         </div>
       </header>
@@ -47,9 +48,9 @@ export default function LandingPage() {
         />
         <div className="absolute inset-0 bg-slate-950/55" />
         <div className="relative mx-auto flex min-h-[620px] max-w-7xl flex-col justify-center px-4 py-24 text-white">
-          <p className="mb-4 inline-flex w-fit items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm font-semibold backdrop-blur">
+          {/* <p className="mb-4 inline-flex w-fit items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm font-semibold backdrop-blur">
             <Sparkles size={16} /> Multi-tenant scheduling for modern service teams
-          </p>
+          </p> */}
           <h1 className="max-w-3xl text-4xl font-extrabold leading-tight sm:text-6xl">Bookwise</h1>
           <p className="mt-5 max-w-2xl text-lg text-slate-100">
             A complete SaaS booking platform for clinics, salons, restaurants, gyms, and appointment-driven businesses.
